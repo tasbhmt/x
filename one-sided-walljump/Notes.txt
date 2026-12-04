@@ -11,4 +11,6 @@ Y subpixel does not matter.
 After a first walljump, we always get subpixel $00 and subspeed $00 if we follow the below table, so we only need to adjust the first catch.
 "X Subpixel" and "X subspeed" are on the catch frame.
 
+Table works regardless of powerup status
+
 With a cape, you can climb 3 tiles with no loss of frames.
