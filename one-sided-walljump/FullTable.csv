@@ -1,0 +1,33 @@
+SubPixelX,SubSpeedX,FrameCount,Inputs
+$00,$00,44,<B < <Bx11 <BYx2 B <BYx2 - >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$10,$00,44,<B < <Bx11 <BYx3 B <BY - >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$20,$00,45,B < <Bx5 B <Bx7 <BYx4 B >BYx3 >Y >BYx2 >Bx4 >x2 >B >x4 >Yx8
+$30,$00,44,<B < <Bx11 <BYx4 B - >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$40,$00,45,B < <Bx6 B <Bx6 <BYx4 B >BYx3 >Y >BYx2 >Bx4 >x2 >B >x4 >Yx8
+$50,$00,44,<B < <Bx6 B <Bx5 <BYx4 - >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$60,$00,44,<B < <Bx8 B <Bx3 <BYx3 B <Y >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$70,$00,44,<B < <Bx7 B <Bx4 <BYx4 - >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$80,$00,44,<B < <Bx8 B <Bx3 <BYx4 - >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$90,$00,44,<B < <Bx10 B <B <BYx3 B <Y >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$A0,$00,44,<B < <Bx9 B <Bx2 <BYx4 - >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$B0,$00,44,<B < <Bx10 B <B <BYx4 - >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$C0,$00,44,<B < <Bx11 <BY B <BYx2 B <Y >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$D0,$00,44,<B < <Bx11 B <BYx4 - >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$E0,$00,44,<B < <Bx11 <BY B <BYx3 - >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$F0,$00,44,<B < <Bx11 <BYx3 Bx2 <Y >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$00,$80,45,<B < <Bx4 B <Bx8 <BYx4 >BY <B >BYx2 >Y >BYx2 >Bx4 >x2 >B >x4 >Yx8
+$10,$80,45,B < <Bx14 <BYx4 >BYx3 >Y >BYx2 >Bx4 >x2 >B >x4 >Yx8
+$20,$80,45,B < <Bx13 <BYx2 B <Bx3 >BYx2 >Y >BYx2 >Bx4 >x2 >B >x4 >Yx8
+$30,$80,45,B < <Bx13 <BY <B <BYx3 >BYx3 >Y >BYx2 >Bx4 >x2 >B >x4 >Yx8
+$40,$80,44,<B < <Bx12 <BYx3 <B > <B >BYx5 >Bx5 >x2 >B >x3 >Yx8
+$50,$80,44,<B < <Bx12 <BYx3 <B < >B >BYx5 >Bx5 >x2 >B >x3 >Yx8
+$60,$80,44,<B < <Bx12 <BYx2 <B <BY <Y >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$70,$80,44,<B < <Bx12 <BYx4 >Y <B >BYx5 >Bx5 >x2 >B >x3 >Yx8
+$80,$80,44,<B < <Bx12 <BYx3 <B <Y >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$90,$80,45,<B - <Bx13 <BYx3 <B <BY >BYx3 >Y >BYx2 >Bx4 >x2 >B >x4 >Yx8
+$A0,$80,45,<B < B <Bx12 <BYx4 >BY <B >BYx2 >Y >BYx2 >Bx4 >x2 >B >x4 >Yx8
+$B0,$80,44,<B < <Bx12 <BYx4 < >BYx6 >Bx5 >x2 >B >x3 >Yx8
+$C0,$80,45,<B - <Bx13 <BYx4 <B >BYx3 >Y >BYx2 >Bx4 >x2 >B >x4 >Yx8
+$D0,$80,45,<B < <Bx2 B <Bx10 <BYx4 >BY <B >BYx2 >Y >BYx2 >Bx4 >x2 >B >x4 >Yx8
+$E0,$80,45,<B < B <Bx12 <BYx4 <B >BYx3 >Y >BYx2 >Bx4 >x2 >B >x4 >Yx8
+$F0,$80,45,<B < <B B <Bx11 <BYx4 <B >BYx3 >Y >BYx2 >Bx4 >x2 >B >x4 >Yx8

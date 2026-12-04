@@ -1,0 +1,14 @@
+Mister's one-sided walljump macro: [(<BY)]15(BY)[(<BY)]2Y[(>BY)]24(>Y)
+It only works with subpixel $00 and subspeed $00.
+Depending on subpos/subspeed, we may lose a frame on the first cycle.
+With subspeed $80, the first cycle usually takes 45F (sometimes 44F). with subspeed $00, it takes 44F and only 45F in a couple of cases.
+
+With subspeed $80, X sub: 4, 5, 6, 7, 8 and B are optimal.
+With subspeed $00, all subpixels are fine except 2 and 4, which takes an extra frame.
+
+Y subpixel does not matter.
+
+After a first walljump, we always get subpixel $00 and subspeed $00 if we follow the below table, so we only need to adjust the first catch.
+"X Subpixel" and "X subspeed" are on the catch frame.
+
+With a cape, you can climb 3 tiles with no loss of frames.
